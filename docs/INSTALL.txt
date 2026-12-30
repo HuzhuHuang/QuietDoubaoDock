@@ -1,0 +1,31 @@
+豆包角标助手 1.0.1  ·  QuietDoubaoDock
+https://github.com/HuzhuHuang/QuietDoubaoDock/releases/tag/v1.0.1
+
+使用前请确认
+• Apple 芯片 Mac。适配豆包 2.43.4，需安装在 /Applications/Doubao.app。
+• 将程序坞放在屏幕底部，关闭自动隐藏。只想暂停遮挡时，重新打开助手即可。
+• 这是独立开发的视觉遮挡工具，保留未读状态和通知。辅助功能授权后，助手会在
+  本机扫描豆包日志以查找角标计数。不会上传日志、读写对话数据库或发送消息。
+
+核对发布页的 SHA-256 后解压，将「豆包角标助手.app」拖到「应用程序」。
+若有旧版，请先退出，并确保未同时设置两份登录启动。打开助手，点击「授权定位
+图标」，在系统设置的辅助功能中允许该应用。如果底色有差异，点「选取底色」，
+再点程序坞内靠近图标的空白处。退出或暂停后，原有角标会重新可见。
+卸载前取消登录启动、退出助手、移除辅助功能授权，再把助手移到废纸篓。
+
+采用本地临时签名，未经 Apple 公证。首次启动可能受阻，请先核对文件来源。
+https://support.apple.com/zh-cn/102445
+
+Apple silicon only. Designed around Doubao 2.43.4 at /Applications/Doubao.app.
+Use a visible bottom Dock. The helper visually covers the badge and leaves unread
+messages and notification settings intact. With Accessibility access, it scans
+local Doubao logs for badge counts. It does not upload logs or send messages.
+
+Verify the ZIP checksum, unzip and move 豆包角标助手.app to Applications. Quit any
+older helper first. Click 授权定位图标 and grant Accessibility access. Reopen to
+pause or quit. Click 选取底色 to sample an empty patch of Dock beside the icon.
+To uninstall, turn off login launch, quit the helper, revoke Accessibility
+access, and move the helper to the Trash.
+
+This build is ad hoc signed and has no Apple notarization. Verify its source.
+https://support.apple.com/en-us/102445
